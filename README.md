@@ -1,4 +1,4 @@
-[![Build Status](https://app.travis-ci.com/kabeleced77/webext-i18n.svg?branch=master)](https://app.travis-ci.com/kabeleced77/webext-i18n)
+[![CI](https://github.com/kabeleced77/webext-i18n/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/kabeleced77/webext-i18n/actions/workflows/ci.yml)
 
 # webext-i18n 
 Encapsulates the access to i18n localised text resources for WebExtensions.
