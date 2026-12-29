@@ -1,0 +1,13 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    ignore:
+      - dependency-name: "typescript"
+        versions: [">=6.1"]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
