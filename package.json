@@ -5,9 +5,11 @@
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "scripts": {
-    "build": "tsc",
-    "test": "mocha --reporter spec",
-    "all": "npm run build && npm run test"
+    "lint": "tsc --noEmit && eslint lib test",
+    "lint:fix": "eslint lib test --fix",
+    "build": "npm run lint && rm -rf ./dist && tsc",
+    "test": "npm run build && mocha --reporter spec",
+    "all": "npm run test"
   },
   "repository": {
     "type": "git",
@@ -15,7 +17,7 @@
   },
   "keywords": [
     "i18n",
-    "WebExtension\u0014s"
+    "WebExtensions"
   ],
   "author": "Kabeleced",
   "license": "MIT",
@@ -23,10 +25,20 @@
     "url": "https://github.com/kabeleced77/webext-i18n/issues"
   },
   "homepage": "https://github.com/kabeleced77/webext-i18n#readme",
+  "files": [
+    "dist/**/*"
+  ],
   "devDependencies": {
-    "@types/chrome": "0.0.88",
-    "chai": "^4.2.0",
-    "mocha": "^6.2.0",
-    "sinon-chrome": "^3.0.1"
+    "@eslint/js": "^10.0.1",
+    "@types/chrome": "^0.3.10",
+    "chai": "^6.3.0",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-plugin-prettier": "^5.5.7",
+    "globals": "^17.15.1",
+    "mocha": "^12.0.3",
+    "prettier": "^3.10.3",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.79.0"
   }
 }
